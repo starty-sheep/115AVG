@@ -44,9 +44,57 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - a
+      - "\u5C0F\u767D"
+      - "\u8B39\u614E"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C0F\u767D2.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - b
+      - "\u5C0F\u767D"
+      - "\u9A5A\u614C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C0F\u767D1.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - c
+      - "\u5C0F\u9ED1"
+      - "\u4E00\u822C"
+      - 
+      - 
+      - 
+      - 
+      - 1.5
+      - 
+      - "\u5C0F\u9ED11.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/weeee/Scenarios/weeee.xls:Character
     type: 1
-    textLength: 166
+    textLength: 205
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 545e0d2a58eea5040af5431f156e9e70, type: 3}
   - rows:
@@ -72,9 +120,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - 3
+      - BG
+      - 
+      - 
+      - 
+      - 
+      - 1.5
+      - 
+      - 3.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - 4
+      - BG
+      - 
+      - 
+      - 
+      - 
+      - 1.5
+      - 
+      - 4.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/weeee/Scenarios/weeee.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 134
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 545e0d2a58eea5040af5431f156e9e70, type: 3}
   - rows:
@@ -115,9 +193,42 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u4E2D\u9593"
+      - Character
+      - 0
+      - -80
+      - 200
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5DE6\u908A"
+      - Character
+      - -300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u53F3\u908A"
+      - Character
+      - 300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/weeee/Scenarios/weeee.xls:Layer
     type: 1
-    textLength: 109
+    textLength: 168
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 545e0d2a58eea5040af5431f156e9e70, type: 3}
   - rows:
