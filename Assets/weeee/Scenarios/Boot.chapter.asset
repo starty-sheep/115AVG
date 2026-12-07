@@ -57,6 +57,14 @@ MonoBehaviour:
       - 
       - 
       - "\u5C0F\u767D2.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C0F\u767D2"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -73,6 +81,14 @@ MonoBehaviour:
       - 
       - 
       - "\u5C0F\u767D1.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C0F\u767D1"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -89,12 +105,20 @@ MonoBehaviour:
       - 1.5
       - 
       - "\u5C0F\u9ED11.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5C0F\u9ED11"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/weeee/Scenarios/weeee.xls:Character
     type: 1
-    textLength: 205
+    textLength: 214
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 545e0d2a58eea5040af5431f156e9e70, type: 3}
   - rows:
@@ -150,9 +174,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Event/100
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/weeee/Scenarios/weeee.xls:Texture
     type: 1
-    textLength: 134
+    textLength: 156
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 545e0d2a58eea5040af5431f156e9e70, type: 3}
   - rows:
@@ -199,7 +238,7 @@ MonoBehaviour:
       - "\u4E2D\u9593"
       - Character
       - 0
-      - -80
+      - -30
       - 200
       isEmpty: 0
       isCommentOut: 0
@@ -210,7 +249,7 @@ MonoBehaviour:
       - "\u5DE6\u908A"
       - Character
       - -300
-      - -80
+      - -30
       - 190
       isEmpty: 0
       isCommentOut: 0
@@ -221,7 +260,7 @@ MonoBehaviour:
       - "\u53F3\u908A"
       - Character
       - 300
-      - -80
+      - -30
       - 190
       isEmpty: 0
       isCommentOut: 0
@@ -395,9 +434,29 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - BGM1
+      - BGM1
+      - Bgm
+      - BGM1.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - BGM2
+      - BGM2
+      - Bgm
+      - BGM2.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/weeee/Scenarios/weeee.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 75
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 545e0d2a58eea5040af5431f156e9e70, type: 3}
   - rows:
